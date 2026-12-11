@@ -27,6 +27,14 @@ Probability calculator for Buckshot Roulette.
   Path ⊥ exists (other machine / external dev) → skip it, this file stands alone.
 - What this project does → `README.md` here.
 
+## Convenciones del proyecto
+
+- **Qué es:** app web para llevar la cuenta de las balas en Buckshot Roulette: registrar partidas, seguir las balas disparadas y ver estadísticas de rendimiento.
+- **Diseño:** «Minimalista, Lujoso y Oscuro». **Mobile-First**: clases base para móvil; los breakpoints de Tailwind (`sm`, `md`, `lg`) para pantallas grandes.
+- **Reutilización sobre creación:** antes de crear un componente, buscar uno parecido y adaptarlo por props. Componentes en PascalCase sin sufijo especial.
+- **Feedback al usuario:** loading, mensajes de éxito y de error claros; errores con `try/catch`, sin fallar en silencio; páginas de error coherentes con la marca.
+- Comunicar en el chat, no con comandos de terminal (`Write-Host`, `echo`).
+
 ## Tareas → GuarNote
 
 Proyecto en GuarNote: Buckshot Tracker Pro
