@@ -23,7 +23,7 @@ rojo como color de acento, rejilla animada, manchas de fondo difusas y una super
 | Aspecto | Decisión |
 |---|---|
 | Modo claro / oscuro | Solo oscuro. No hay selector: el `body` se fija en `#0a0a0a`/`#e5e5e5` en `index.css` y `App.tsx` usa `bg-neutral-950`. La excepción es `BrandFooter`: sus clases `dark:` siguen la preferencia del sistema (`darkMode: 'media'` en `tailwind.config.js`), así que con el sistema en modo claro el pie muestra sus colores claros, aunque se usa con `forceDark` |
-| Mobile o desktop primero | A confirmar (ver abajo). Los textos y paddings llevan variantes `md:` (ej. `text-[9px] md:text-xs`), lo que indica que se pensó para pantallas chicas y se agranda en desktop |
+| Mobile o desktop primero | Mobile first. Los textos y paddings base son para pantallas chicas y las variantes `md:` los agrandan en desktop (ej. `text-[9px] md:text-xs`) |
 | Paleta y tokens | No hay variables de tema. Los colores son clases de Tailwind directas (`red-600`, `zinc-*`, `neutral-950`, `yellow-600`) en los componentes. `index.css` define utilidades propias en CSS puro: `.glass`, `.crt-overlay`, `.bg-grid-pattern`, `.mono`, animaciones (`blob`, `grid-pan`, `pulse-red`, línea de escaneo) |
 | Tipografía | `Inter` (sans) y `JetBrains Mono` (mono, clase `.mono`/`font-mono`), cargadas desde Google Fonts en `index.html`. Las familias `sans` y `mono` se declaran en `tailwind.config.js` |
 | Librería de componentes | Ninguna: componentes propios (`SetupForm`, `SlotCard`, `StatusBoard`, `HistoryLog`, `BrandFooter`) con Tailwind. Iconos de `lucide-react` |
@@ -38,6 +38,5 @@ rojo como color de acento, rejilla animada, manchas de fondo difusas y una super
 ## A confirmar por el owner
 
 - Si el pie tiene que verse siempre oscuro, también con el sistema en modo claro (hoy sigue al sistema).
-- Si es mobile first o desktop first.
 - Si el idioma de la interfaz (inglés) es definitivo.
 - Material You: a decidir; la estética actual es deliberadamente distinta de Material 3.
