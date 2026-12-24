@@ -1,6 +1,4 @@
 
-/* Eliminamos @tailwind directives para que funcione sin build step */
-
 body {
   font-family: 'Inter', sans-serif;
   background-color: #0a0a0a;
@@ -104,3 +102,11 @@ body {
   pointer-events: none;
   z-index: 1;
 }
+
+/*
+ * Tailwind va al final a propósito: con la misma especificidad, sus reglas ganan sobre las de arriba.
+ * Es el orden con el que se diseñó la app; si se mueve, cambia la apariencia.
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
